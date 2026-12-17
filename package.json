@@ -25,9 +25,9 @@
     "openclaw": ">=2026.10.8"
   },
   "devDependencies": {
-    "@types/node": "24.19.4",
-    "openclaw": "2026.12.4",
-    "oxlint": "1.96.0",
+    "@types/node": "24.19.5",
+    "openclaw": "2026.12.10",
+    "oxlint": "1.97.0",
     "typescript": "7.0.2"
   },
   "openclaw": {
@@ -47,7 +47,7 @@
     }
   },
   "dependencies": {
-    "typebox": "1.4.8"
+    "typebox": "1.4.9"
   },
   "files": [
     "assets/",
